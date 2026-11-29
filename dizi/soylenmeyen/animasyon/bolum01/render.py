@@ -589,6 +589,8 @@ if __name__ == "__main__":
         for key in SHOTFN:
             n = nframes(key); k = max(1, n // 120)
             for j in range(k): jobs.append((key, n * j // k, n * (j + 1) // k, j))
+        jobs = [j for j in jobs if not os.path.exists(f"clips/{[x['key'] for x in P['shots']].index(j[0]):02d}_{j[0]}_{j[3]}.mp4")]
+        print('kalan', len(jobs), flush=True)
         with Pool(4) as pool:
             for out, n in pool.imap_unordered(render_range, jobs): print(out, n, flush=True)
         with open("clips/list.txt", "w") as f:
