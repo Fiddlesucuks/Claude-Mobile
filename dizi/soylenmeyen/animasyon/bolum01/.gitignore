@@ -5,3 +5,5 @@ plan.json
 mix.wav
 subs.ass
 *.mp4
+__pycache__/
+render.log
