@@ -1,0 +1,131 @@
+1
+00:00:01,600 --> 00:00:03,780
+ADA (iç ses): Bazı cümleler söylenmez.
+
+2
+00:00:04,330 --> 00:00:06,173
+ADA (iç ses): Yıllarca taşınır.
+
+3
+00:00:06,423 --> 00:00:09,539
+ADA (iç ses): Bir kitabın arasında… bir bakışın ucunda.
+
+4
+00:00:24,489 --> 00:00:27,688
+ADA (iç ses): Beş yıl oldu. Aynı vapur, aynı saat.
+
+5
+00:00:31,138 --> 00:00:31,897
+SELİM (iç ses): Ada.
+
+6
+00:00:32,747 --> 00:00:35,201
+SELİM (iç ses): Geri dön. Bir sonrakine binersin.
+
+7
+00:00:35,251 --> 00:00:36,611
+SELİM (iç ses): …Son vapur bu.
+
+8
+00:00:39,661 --> 00:00:42,810
+ADA (iç ses): Oraya oturma. Lütfen oraya oturma.
+
+9
+00:00:45,060 --> 00:00:47,880
+ADA (iç ses): Camda görüyorum onu. Bana bakmıyor.
+
+10
+00:00:48,530 --> 00:00:51,263
+ADA (iç ses): Hep böyleydi. Bakmadan bakardı.
+
+11
+00:00:53,313 --> 00:00:55,008
+SELİM (iç ses): Saçlarını kestirmiş.
+
+12
+00:00:55,758 --> 00:00:57,794
+SELİM (iç ses): Sorma. Hiçbir şey sorma.
+
+13
+00:00:57,944 --> 00:00:59,520
+SELİM (iç ses): Sormaya hakkın yok.
+
+14
+00:01:01,270 --> 00:01:02,775
+ÇAYCI: Çay! Sıcak çay!
+
+15
+00:01:03,925 --> 00:01:05,396
+ADA: Bir çay, lütfen.
+
+16
+00:01:05,166 --> 00:01:06,048
+SELİM: Bir çay.
+
+17
+00:01:06,698 --> 00:01:10,373
+ÇAYCI: Ooo… Siz… siz eskiden hep beraber otururdunuz, değil mi?
+
+18
+00:01:10,323 --> 00:01:13,051
+ÇAYCI: Korona zamanı. Her gece, bu sefer.
+
+19
+00:01:14,901 --> 00:01:16,442
+ADA: Karıştırıyorsunuz.
+
+20
+00:01:17,692 --> 00:01:18,959
+SELİM (iç ses): Karıştırmıyor.
+
+21
+00:01:25,209 --> 00:01:26,313
+SELİM: Düşürdünüz.
+
+22
+00:01:26,463 --> 00:01:29,425
+ADA: Teşekkürler. Her gece burada uyuyorsunuz.
+
+23
+00:01:29,475 --> 00:01:32,502
+SELİM: Vardiyadan sonra vapurdan başka yerde uyuyamıyorum.
+
+24
+00:01:32,952 --> 00:01:34,854
+SELİM: “Kıyıda Bekleyenler.” İyi mi?
+
+25
+00:01:34,804 --> 00:01:37,950
+ADA: Bilmiyorum, bitirmedim. Bitince size veririm.
+
+26
+00:01:38,200 --> 00:01:38,956
+SELİM: Yarın?
+
+27
+00:01:39,106 --> 00:01:39,844
+ADA: Yarın.
+
+28
+00:01:40,694 --> 00:01:42,982
+ADA (iç ses): O “yarın” kırk iki gün sürdü.
+
+29
+00:01:43,132 --> 00:01:47,853
+ADA (iç ses): Her gece aynı saatte. Hiç numara istemedi. Ben de vermedim.
+
+30
+00:01:57,503 --> 00:01:58,414
+ADA (iç ses): O kitap…
+
+31
+00:02:02,903 --> 00:02:04,909
+ADA (iç ses): O kitabı ona ben vermedim.
+
+32
+00:02:05,459 --> 00:02:09,816
+ADA (iç ses): Son akşam kardeşime verdim. Can'a. Ona götürsün diye.
+
+33
+00:02:11,066 --> 00:02:13,307
+ADA (iç ses): Can o gece eve dönmedi.
