@@ -1,0 +1,103 @@
+1
+00:00:10,600 --> 00:00:11,861
+DEFNE: Günaydın millet!
+
+2
+00:00:11,861 --> 00:00:17,294
+DEFNE: Bugün size söz verdiğim gibi “bir günde 5 farklı kahvaltı” videosunu çekiyoruz.
+
+3
+00:00:17,344 --> 00:00:18,878
+DEFNE: Kerem, söyle bir şey.
+
+4
+00:00:18,828 --> 00:00:20,785
+KEREM: Ben sadece yemek için buradayım.
+
+5
+00:00:23,335 --> 00:00:25,536
+DEFNE: Kerem… kanala sen mi video yükledin?
+
+6
+00:00:25,586 --> 00:00:26,633
+KEREM: Hayır. Neden?
+
+7
+00:00:26,783 --> 00:00:28,989
+DEFNE: “Son Video” diye bir şey yüklenmiş.
+
+8
+00:00:28,989 --> 00:00:33,220
+DEFNE: Planlanmış yayın… yarının tarihiyle ayarlanmış. Ama… şu an açık.
+
+9
+00:00:36,870 --> 00:00:40,287
+VİDEODAKİ DEFNE: Bu videoyu izliyorsan… hafızan yine silindi demektir.
+
+10
+00:00:40,737 --> 00:00:44,041
+VİDEODAKİ DEFNE: Bunu ikinci kez yapıyorum. Belki üçüncü… bilmiyorum.
+
+11
+00:00:45,291 --> 00:00:50,288
+VİDEODAKİ DEFNE: Sana her şeyi bir anda anlatamam. Bir anda öğrenirsen, yine fark ederler.
+
+12
+00:00:50,438 --> 00:00:54,467
+VİDEODAKİ DEFNE: Her gün bir video gelecek. Her birinde bir şey öğreneceksin.
+
+13
+00:00:54,717 --> 00:00:58,361
+VİDEODAKİ DEFNE: Bugün saat 15:00'te kapı çalınacak. Sakın açma.
+
+14
+00:00:58,911 --> 00:01:01,426
+VİDEODAKİ DEFNE: Ve Defne… Kerem'e bu videoyu gösterme.
+
+15
+00:01:05,476 --> 00:01:08,367
+KEREM: Bu… yapay zekâ falan. Biri seninle dalga geçiyor.
+
+16
+00:01:08,617 --> 00:01:10,765
+DEFNE: Saçım. Kerem, saçım kısa!
+
+17
+00:01:10,815 --> 00:01:12,978
+DEFNE: Ben saçımı en son… hatırlamıyorum.
+
+18
+00:01:13,028 --> 00:01:14,409
+KEREM: Defne, sakin ol.
+
+19
+00:01:14,559 --> 00:01:18,392
+DEFNE: O videoda yara izim yok. Yani bu… kazadan önce çekilmiş.
+
+20
+00:01:19,042 --> 00:01:19,949
+DEFNE: Saat kaç?
+
+21
+00:01:28,099 --> 00:01:30,756
+KEREM: Hiçbir şey olmayacak. Bak, gör bak.
+
+22
+00:01:33,706 --> 00:01:34,850
+KEREM: Gördün mü? Sa—
+
+23
+00:01:40,600 --> 00:01:43,273
+KAPIDAKİ SES: Defne? Ben geldim. Aç kapıyı.
+
+24
+00:01:44,523 --> 00:01:45,806
+DEFNE: Bu ses… bu Emre.
+
+25
+00:01:46,156 --> 00:01:46,729
+DEFNE: Abim.
+
+26
+00:01:48,379 --> 00:01:49,358
+DEFNE: KEREM, DUR!
